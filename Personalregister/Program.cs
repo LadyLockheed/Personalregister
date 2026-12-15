@@ -43,7 +43,9 @@
 
                 Console.Write(" Ange lön: ");
                 string salaryInput = Console.ReadLine();
-                double salary = double.Parse(salaryInput);
+
+                // failsafe ifall användaren skriver in bokstäver istället för siffror
+                double.TryParse(salaryInput, out double salary);
 
                 Person employee = new Person { name = name, salary = salary };
                 staffList.Add(employee);
@@ -51,8 +53,6 @@
       
             }
             while (keepAdding);
-
-           
 
         }
 
@@ -66,20 +66,20 @@
     }
 
     class Person
-        {
+    {
             public string? name;
        
             public double salary;
-        }
+    }
 
     class Employees
-        {
+    {
             private Person[] employees;
             public Employees(Person[] employees)
             {
                 this.employees = employees;
             }
-        }
+    }
 
 
 
