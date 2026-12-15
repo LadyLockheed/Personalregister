@@ -21,12 +21,13 @@
         public static void AddPersonToStaffList(List<Person> staffList)
         {
            
-           bool keepAdding = true;
-           
+            bool keepAdding = true;
+            bool firstTime = staffList.Count == 0;
+
             do
             {
 
-                if (staffList.Count > 0) {
+                if (firstTime) {
                    Console.WriteLine("Tryck enter om du vill lägga till en ny person, annars skriv nej.");
                    string answer = Console.ReadLine();
               
