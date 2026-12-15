@@ -4,7 +4,7 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Personalregister");
+            Console.WriteLine("Uppgift: Personalregister");
         }
     }
 }
